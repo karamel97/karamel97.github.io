@@ -8,6 +8,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Kitap ve Oyun — etkinlik kartı */
+.act-intro { max-width: 720px; margin: 14px auto 0; font-size: 16px; color: var(--ink-soft); }
+.act-note { max-width: 1000px; margin: 28px auto 0; padding: 0 40px; }
+.act-note p { margin: 0; padding: 14px 20px; background: rgba(143,160,128,0.16); border-radius: 12px; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); }
+.act-list { max-width: 1000px; margin: 0 auto; padding: 0 40px; display: flex; flex-direction: column; gap: 24px; }
+.act-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; padding: 36px; display: grid; grid-template-columns: 340px 1fr; gap: 36px; align-items: start; }
+.act-photo { position: sticky; top: 100px; aspect-ratio: 4/3; border-radius: 12px; overflow: hidden; background: var(--box); border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; }
+.act-photo img { width: 100%; height: 100%; object-fit: cover; }
+.act-photo svg { width: 38%; height: auto; stroke: var(--mustard-deep); opacity: .55; }
+.act-body { min-width: 0; }
+.act-body .act-age { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--mustard); color: var(--ink); padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+.act-body h3 { font-family: var(--font-display); font-size: clamp(24px, 3vw, 30px); font-weight: 700; margin: 0 0 6px; line-height: 1.2; }
+.act-body .act-sub { font-family: var(--font-display); font-style: italic; font-size: 16px; color: var(--sage-deep); margin: 0 0 18px; }
+.act-skill { font-size: 14px; color: var(--ink-soft); margin: 0 0 22px; }
+.act-skill strong { color: var(--ink); }
+.act-body h4 { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--sage-deep); margin: 0 0 10px; }
+.act-body p { font-size: 15px; line-height: 1.7; margin: 0 0 22px; }
+.act-steps { margin: 0 0 24px; padding: 0; list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 10px; }
+.act-steps li { counter-increment: s; position: relative; padding-left: 38px; font-size: 15px; line-height: 1.65; }
+.act-steps li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 50%; background: var(--sage); color: var(--ink); font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.act-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 24px; }
+.act-level { background: var(--box); border-radius: 12px; padding: 14px 16px; }
+.act-level b { display: block; font-size: 13px; margin-bottom: 4px; }
+.act-level span { font-size: 13.5px; line-height: 1.55; color: var(--ink-soft); }
+.act-tip { background: var(--mustard); border-radius: 12px; padding: 18px 20px; }
+.act-tip h4 { color: var(--ink); }
+.act-tip p { margin: 0; font-size: 14.5px; }
+.act-credit { max-width: 1000px; margin: 18px auto 0; padding: 0 40px; font-size: 12px; color: var(--ink-faint); text-align: center; }
+.act-soon { max-width: 1000px; margin: 24px auto 0; padding: 0 40px; }
+.act-soon div { border: 1.5px dashed var(--line); border-radius: 16px; padding: 26px; text-align: center; font-size: 14.5px; color: var(--ink-faint); }
+@media (max-width: 820px) {
+  .act-card { grid-template-columns: 1fr; padding: 24px; gap: 22px; }
+  .act-photo { position: static; aspect-ratio: 4/3; }
+  .act-photo svg { width: 18%; }
+  .act-levels { grid-template-columns: 1fr; }
+  .act-list, .act-note, .act-soon, .act-credit { padding-left: 20px; padding-right: 20px; }
+}
+</style>
 </head>
 <body>
 
@@ -43,17 +82,96 @@
   <div class="nav-overlay"></div>
 </header>
 
-<div class="section-head" style="margin-top:70px;">
+<div class="section-head" style="margin-top:70px; margin-bottom:0;">
   <div class="eyebrow">Kitap ve Oyun</div>
   <h2>Evde uygulanabilecek öneriler</h2>
+  <p class="act-intro">Dinleme ve dil becerilerini evde, günlük hayatın içinde destekleyebileceğiniz etkinlikler. Her etkinlik özel bir malzeme gerektirmeden, evdeki kitap ve oyuncaklarla uygulanabilir.</p>
 </div>
 
-<div class="suggestions">
-  <div class="suggestion-row">
-    <h3>Örnek kitap / oyun önerisi</h3>
-    <p>Kısa bir açıklama buraya gelecek — dil gelişimini destekleyen önerilerini burada listeleyebilirsin.</p>
-  </div>
+<div class="act-note">
+  <p>Bu sayfadaki etkinlikler bağımsızdır; herhangi bir marka veya yayınevi ile ticari ilişkim yoktur. Etkinlikler tanı ve tedavinin yerine geçmez. Çocuğunuzun işitme ve dil gelişimiyle ilgili endişeniz varsa lütfen bir uzmana başvurun.</p>
 </div>
+
+<div class="section-head" style="margin:56px auto 28px;">
+  <div class="eyebrow">Etkinlikler</div>
+  <h2>Birlikte oynayalım</h2>
+</div>
+
+<div class="act-list">
+  <article class="act-card reveal">
+    <div class="act-photo"><img src="oyun-puzzle.jpg" alt="Çocuk ve yetişkin birlikte ahşap puzzle yapıyor" style="object-position:50% 45%;"></div>
+    <div class="act-body">
+      <span class="act-age">4–5 yaş ve üzeri</span>
+      <h3>Sihirli Kelime, Eksik Parça</h3>
+      <p class="act-sub">Dinleme becerisini puzzle ile destekleyen etkinlik</p>
+      <p class="act-skill"><strong>Destekleyebileceği beceriler:</strong> işitsel dikkat, dinleme, yönerge takibi, sabır ve sıra bekleme</p>
+
+      <h4>Malzemeler</h4>
+      <p>Çocuğun yaşına uygun bir puzzle (4–5 yaş için genellikle 12–24 parça) ve resimli bir hikâye kitabı.</p>
+
+      <h4>Nasıl oynanır?</h4>
+      <ol class="act-steps">
+        <li>Birlikte yaşa uygun bir puzzle ve bir resimli kitap seçin.</li>
+        <li>Kitaptan bir <b>sihirli kelime</b> belirleyin: bir renk, bir şekil veya bir karakterin ismi.</li>
+        <li>Sihirli kelimeyi söyleyin ve çocukla birlikte bir kez tekrar edin.</li>
+        <li>Kitabı okurken çocuk sihirli kelimeyi her duyduğunda puzzle'a bir parça yerleştirsin.</li>
+        <li>Kitap bittiğinde puzzle de tamamlanmış olsun.</li>
+      </ol>
+
+      <h4>Oyunu çocuğunuza göre ayarlayın</h4>
+      <p style="margin-bottom:12px;">Sihirli kelime sayısını artırarak oyunu zorlaştırabilir, azaltarak kolaylaştırabilirsiniz. Çocuğunuz rahatladıkça bir adım ileri gidin.</p>
+      <div class="act-levels">
+        <div class="act-level"><b>Kolaylaştırın</b><span>Tek sihirli kelimeyle başlayın. Kısa bir kitap ve az parçalı bir puzzle seçin.</span></div>
+        <div class="act-level"><b>Zorlaştırın</b><span>Sihirli kelime sayısını artırın: iki, üç veya daha fazla (örneğin farklı renkler). Her kelime için farklı bir parça grubu kullanabilirsiniz.</span></div>
+        <div class="act-level"><b>Rolleri değiştirin</b><span>Kelimeleri çocuk seçsin ve ebeveyn için puzzle'ı tamamlasın.</span></div>
+      </div>
+
+      <div class="act-tip">
+        <h4>Uzman notu</h4>
+        <p>Ortamı sessiz tutun ve televizyonu kapatın. Çocukla aynı seviyede, yüzünüz görünecek şekilde oturun. Kitabı doğal ses tonunuzla okuyun, sihirli kelimeyi vurgulamayın; böylece çocuk gerçekten dinleyerek yakalar.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="act-card reveal">
+    <div class="act-photo"><img src="oyun-ses-avcisi.jpg" alt="Dikkatle dinleyen bir eşeğin kulakları" style="object-position:50% 40%;"></div>
+    <div class="act-body">
+      <span class="act-age">3 yaş ve üzeri</span>
+      <h3>Ses Avcısı</h3>
+      <p class="act-sub">Çevredeki sesleri birlikte keşfetme etkinliği</p>
+      <p class="act-skill"><strong>Destekleyebileceği beceriler:</strong> ses farkındalığı ve işitsel dikkat</p>
+
+      <h4>Malzemeler</h4>
+      <p>Özel bir malzeme gerekmez. İsterseniz bulunan sesleri işaretlemek için kâğıt ve kalem kullanabilirsiniz.</p>
+
+      <h4>Nasıl oynanır?</h4>
+      <ol class="act-steps">
+        <li>Evde, bahçede ya da parkta birlikte dinleyeceğiniz bir yer seçin.</li>
+        <li>Çocukla birlikte sessizce durun: "Şimdi kulaklarımızı açıyoruz, hangi sesleri duyacağız?"</li>
+        <li>Birkaç saniye sessizce dinleyin.</li>
+        <li>Duyduğunuz bir sesi söyleyin (kuş, araba, su sesi, kapı) ve sesin nereden geldiğini birlikte gösterin.</li>
+        <li>Sırayı çocuğa verin: o da duyduğu sesi söylesin veya göstersin.</li>
+        <li>Bulduğunuz her sesi isterseniz bir "avcı listesine" çizerek veya işaretleyerek ekleyin.</li>
+      </ol>
+
+      <h4>Oyunu çocuğunuza göre ayarlayın</h4>
+      <div class="act-levels">
+        <div class="act-level"><b>Kolaylaştırın</b><span>Net duyulan, tanıdık seslerle başlayın (kapı zili, su sesi). Tek bir sesi birlikte bulun.</span></div>
+        <div class="act-level"><b>Zorlaştırın</b><span>Bulunacak ses sayısını artırın. Daha hafif veya uzaktaki sesleri arayın, sesin nereden geldiğini de bulun.</span></div>
+        <div class="act-level"><b>Rolleri değiştirin</b><span>Çocuk "ses avcısı" olsun ve duyduğu sesleri size anlatsın.</span></div>
+      </div>
+
+      <div class="act-tip">
+        <h4>Uzman notu</h4>
+        <p>Etkinliği televizyon ve müzik kapalıyken, görece sakin bir ortamda yapın. Çocuğunuz işitme cihazı veya koklear implant kullanıyorsa cihazların takılı ve çalışır durumda olduğundan emin olun. Oyun bir sınav değildir; çocuk bir sesi bulamazsa düzeltmeyin, sesi siz söyleyip birlikte devam edin.</p>
+      </div>
+    </div>
+  </article>
+</div>
+
+<p class="act-credit">Görseller: Yan Krukov ve Gökşun Barış Gökalp, Pexels</p>
+
+<div class="act-soon reveal"><div>Yeni etkinlikler yakında eklenecek.</div></div>
 
 <footer class="site-footer">
   <div class="footer-inner">
