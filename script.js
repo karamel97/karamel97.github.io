@@ -72,20 +72,21 @@ document.addEventListener('DOMContentLoaded', function () {
   if (!sw) return;
   var links = sw.querySelectorAll('a');
   if (links.length < 2) return;
-  var isEn = document.documentElement.lang === 'en';
   var path = location.pathname;
-  var inArticles = path.indexOf('/articles/') !== -1;
-  var file = path.substring(path.lastIndexOf('/') + 1) || 'index.html';
   var hash = location.hash || '';
-  if (isEn) {
-    links[0].href = (inArticles ? '../../articles/' + file : '../' + file) + hash;
+  var onEn = /^\/en(\/|$)/.test(path);
+  if (onEn) {
+    // İngilizce sayfadan Türkçe karşılığına: yoldaki /en kısmını çıkar
+    var trPath = path.replace(/^\/en(\/|$)/, '/');
+    if (trPath === '/' || trPath === '') trPath = '/index.html';
+    links[0].href = trPath + hash;
   } else {
-    var target = (inArticles ? '../en/articles/' + file : 'en/' + file);
-    var home = inArticles ? '../en/index.html' : 'en/index.html';
-    links[1].href = home;
+    // Türkçe sayfadan İngilizce karşılığına (varsa), yoksa İngilizce ana sayfaya
+    var enPath = '/en' + (path === '/' ? '/index.html' : path);
+    links[1].href = '/en/index.html';
     if (window.fetch) {
-      fetch(target, { method: 'HEAD' }).then(function (r) {
-        if (r.ok) links[1].href = target + hash;
+      fetch(enPath, { method: 'HEAD' }).then(function (r) {
+        if (r.ok) links[1].href = enPath + hash;
       }).catch(function () {});
     }
   }
