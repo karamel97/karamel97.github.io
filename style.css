@@ -305,7 +305,7 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 .about-photo.placeholder { background: var(--box); border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; }
 .about-photo.placeholder img { width: 42%; height: auto; object-fit: contain; opacity: .5; }
 .about-text .art-eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage-deep); margin-bottom: 10px; }
-.about-text h1 { font-family: var(--font-display); font-size: clamp(28px, 4vw, 36px); font-weight: 700; margin: 0 0 8px; }
+.about-text h1 { font-family: var(--font-display); font-size: clamp(24px, 3vw, 28px); font-weight: 700; margin: 0 0 8px; }
 .about-titles { font-size: 14px; color: var(--ink-soft); margin-bottom: 18px; }
 .about-text p { font-size: 14.5px; line-height: 1.7; margin: 0 0 12px; }
 .about-more { max-width: 1000px; margin: 0 auto; padding: 40px 40px 0; }
