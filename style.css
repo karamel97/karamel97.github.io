@@ -313,7 +313,7 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 .about-hero.no-photo { grid-template-columns: 1fr; }
 .about-hero.no-photo .about-text { max-width: 760px; }
 .about-more p, .about-more li { font-size: 14.5px; line-height: 1.7; }
-.about-more p { margin: 0 0 12px; }
+.about-text p, .about-more p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 
 .article-header { max-width: 720px; margin: 0 auto; padding: 70px 40px 0; text-align: center; }
 .art-eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage-deep); margin-bottom: 18px; }
