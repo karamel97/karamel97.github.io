@@ -311,7 +311,7 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 .about-more { max-width: 1000px; margin: 0 auto; padding: 40px 40px 0; }
 /* Fotoğraf olmadan: tek sütun, okunaklı satır uzunluğu */
 .about-hero.no-photo { grid-template-columns: 1fr; }
-.about-hero.no-photo .about-text, .about-more p { max-width: 760px; }
+.about-hero.no-photo .about-text { max-width: 760px; }
 .about-more p, .about-more li { font-size: 14.5px; line-height: 1.7; }
 .about-more p { margin: 0 0 12px; }
 
