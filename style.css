@@ -87,9 +87,9 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 .btn-pill.mustard { background: var(--mustard); }
 
 /* ---------- Hero ---------- */
-.hero { padding: 36px 0 40px; }
+.hero { padding: 0 0 40px; }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; }
-.hero-grid > div:first-child { padding-top: 34px; }
+.hero-grid > div:first-child { padding-top: 70px; }
 .hero h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 3.2vw, 42px); line-height: 1.18; margin: 0 0 20px; max-width: 14ch; color: var(--ink); }
 .hero .lede { font-size: 16px; color: var(--ink-soft); max-width: 44ch; margin: 0 0 26px; }
 .hero-visual { position: relative; aspect-ratio: 4/5; border-radius: 12px; overflow: hidden; }
@@ -100,11 +100,12 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 .hero-dots button.active { background: #fff; transform: scale(1.25); }
 @media (prefers-reduced-motion: reduce) { .hero-visual img { transition: none; } }
 @media (max-width: 820px) {
+  .hero { padding: 28px 0 40px; }
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
   .hero-grid > div:first-child { padding-top: 0; }
   .hero-visual { width: 100%; max-width: 340px; margin: 0 auto; order: -1; }
 }
-@media (max-width: 700px) { .hero { padding: 40px 0; } .hero h1 { font-size: clamp(22px,6vw,28px); } }
+@media (max-width: 700px) { .hero { padding: 28px 0 40px; } .hero h1 { font-size: clamp(22px,6vw,28px); } }
 
 /* ---------- Statement (iki sütun) ---------- */
 .statement-section { padding: 100px 0; }
@@ -256,7 +257,8 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 
 /* ---------- Orta boy ekranlar (dizüstü vb.) — biraz sıkılaştır ---------- */
 @media (max-width: 1180px) and (min-width: 821px) {
-  .hero { padding: 48px 0 0; }
+  .hero { padding: 0 0 0; }
+  .hero-grid > div:first-child { padding-top: 56px; }
   .statement-section { padding: 70px 0; }
   .workshop-head { margin-top: 76px; }
   .categories-head { margin: 76px auto 32px; }
