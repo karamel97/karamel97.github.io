@@ -46,13 +46,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-o
 /* ---------- Header ---------- */
 .site-header { padding: 22px 0; border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: 0; z-index: 30; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; }
-.logo-block { display: flex; align-items: center; gap: 12px; }
-.logo-block { gap: 14px; }
-.logo-block img { height: 64px; width: auto; flex-shrink: 0; }
-.logo-text { display: flex; flex-direction: row; align-items: center; gap: 14px; line-height: 1.2; }
-.logo-text::before { content: ""; width: 1.5px; height: 36px; background: var(--sage-deep); opacity: .55; flex-shrink: 0; }
-.logo-text .l1 { display: none; }
-.logo-text .l2 { font-family: var(--font-display); font-size: 17px; font-style: italic; color: var(--sage-deep); }
 
 nav.site-nav { display: flex; gap: 30px; align-items: center; }
 nav.site-nav a { color: var(--ink); font-size: 14px; font-weight: 600; }
@@ -82,8 +75,6 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 .nav-dropdown-menu a { display: block; padding: 9px 20px; font-size: 13.5px; font-weight: 500; color: var(--ink-soft); white-space: nowrap; }
 .nav-dropdown-menu a:hover { color: var(--sage-deep); background: rgba(143,160,128,0.12); }
 
-@media (max-width: 1180px) and (min-width: 821px) { html[lang="en"] .logo-text { display: none; } }
-@media (max-width: 420px) { .logo-block { gap: 10px; } .logo-block img { height: 52px; } .logo-text { gap: 10px; } .logo-text::before { height: 30px; } .logo-text .l2 { font-size: 14px; } }
 
 /* Pill buttons */
 .btn-pill { display: inline-block; font-weight: 700; font-size: 14.5px; padding: 13px 30px; border-radius: 999px; color: var(--ink); background: var(--sage); transition: opacity .15s ease, transform .15s ease; }
@@ -420,3 +411,13 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
     padding-left: 20px; padding-right: 20px;
   }
 }
+
+
+.logo-block { display: flex; align-items: center; gap: 12px; }
+.logo-block img { height: 48px; width: auto; flex-shrink: 0; }
+.logo-text { display: flex; flex-direction: column; line-height: 1.15; }
+.logo-text .l1 { display: block; font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #5E6D4E; }
+.logo-text .l2 { font-size: 0; line-height: 0; }
+.logo-text .l2::after { content: "Odyolog"; display: block; margin-top: 3px; color: #5E6D4E; font-family: var(--font-display); font-style: italic; font-size: 15px; line-height: 1.2; }
+html[lang="en"] .logo-text .l2::after { content: "Audiologist"; }
+@media (max-width: 420px) { .logo-block { gap: 10px; } .logo-block img { height: 42px; } .logo-text .l1 { font-size: 17px; } }
