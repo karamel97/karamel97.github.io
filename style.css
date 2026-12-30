@@ -51,6 +51,8 @@ nav.site-nav { display: flex; gap: 30px; align-items: center; }
 nav.site-nav a { color: var(--ink); font-size: 14px; font-weight: 600; }
 nav.site-nav a:hover { color: var(--sage-deep); }
 nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
+nav.site-nav > a, nav.site-nav > .nav-dropdown > a { text-transform: uppercase; font-size: 13px; font-weight: 500; letter-spacing: .08em; }
+nav.site-nav .lang-switch a { font-size: 13px; letter-spacing: .06em; }
 .lang-switch { display: flex; gap: 6px; font-size: 12px; }
 .lang-switch a { padding: 3px 7px; border-radius: 4px; color: var(--ink-faint); font-weight: 400; }
 .lang-switch a.active { color: var(--sage-deep); font-weight: 700; }
@@ -86,7 +88,7 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 .hero { padding: 0 0 40px; }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; }
 .hero-grid > div:first-child { padding-top: 70px; }
-.hero h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 3.2vw, 42px); line-height: 1.18; margin: 0 0 20px; max-width: 20ch; color: var(--ink); }
+.hero h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.28; letter-spacing: -0.005em; margin: 0 0 20px; max-width: 22ch; color: var(--ink); }
 .hero .lede { font-size: 16px; color: var(--ink-soft); max-width: 44ch; margin: 0 0 26px; }
 .hero .eyebrow { font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 14px; }
 .hero-visual { position: relative; aspect-ratio: 4/5; border-radius: 12px; overflow: hidden; }
@@ -401,6 +403,8 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
   }
   nav.site-nav.open { right: 0; }
   nav.site-nav a { font-size: 16px; }
+  nav.site-nav > a, nav.site-nav > .nav-dropdown > a { font-size: 14px; }
+  nav.site-nav .lang-switch a { font-size: 14px; }
   nav.site-nav .lang-switch { margin-top: 8px; }
   body.menu-open-lock { overflow: hidden; }
   .nav-dropdown-menu { position: static; transform: none; display: block; box-shadow: none; border: none; padding: 4px 0 4px 16px; background: transparent; }
