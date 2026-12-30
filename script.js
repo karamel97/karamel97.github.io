@@ -1,3 +1,36 @@
+// Menü: "Eğitim ve Seminerler" + "Kitap ve Oyun" yerine "Atölye" açılır menüsü
+(function () {
+  var nav = document.querySelector('.site-nav');
+  if (!nav) return;
+  var edu = nav.querySelector('a[href$="danismanlik.html"]');
+  var book = nav.querySelector('a[href$="kitap-ve-oyun.html"]');
+  if (!edu || !book || edu.parentNode !== nav || book.parentNode !== nav) return;
+  var prefix = edu.getAttribute('href').replace('danismanlik.html', '');
+  var en = document.documentElement.lang === 'en';
+  var labels = en
+    ? ['Workshop', 'Training and Seminars', 'Play and Activities', 'Books, Films and Documentaries', 'Materials']
+    : ['Atölye', 'Eğitim ve Seminerler', 'Oyun ve Etkinlikler', 'Kitap, Film ve Belgesel', 'Materyaller'];
+  var pages = ['danismanlik.html', 'oyun-ve-etkinlikler.html', 'okuma-onerileri.html', 'kitap-ve-oyun.html'];
+  var wrap = document.createElement('div');
+  wrap.className = 'nav-dropdown';
+  var top = document.createElement('a');
+  top.href = prefix + 'index.html#atolye';
+  top.textContent = labels[0];
+  var menu = document.createElement('div');
+  menu.className = 'nav-dropdown-menu';
+  pages.forEach(function (p, i) {
+    var a = document.createElement('a');
+    a.href = prefix + p;
+    a.textContent = labels[i + 1];
+    menu.appendChild(a);
+  });
+  wrap.appendChild(top);
+  wrap.appendChild(menu);
+  nav.insertBefore(wrap, edu);
+  nav.removeChild(edu);
+  nav.removeChild(book);
+})();
+
 document.addEventListener('DOMContentLoaded', function () {
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.querySelector('.site-nav');
