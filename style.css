@@ -413,11 +413,13 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 }
 
 
+/* Başlık: isim ve ünvan */
 .logo-block { display: flex; align-items: center; gap: 12px; }
 .logo-block img { height: 48px; width: auto; flex-shrink: 0; }
-.logo-text { display: flex; flex-direction: column; line-height: 1.15; }
-.logo-text .l1 { display: block; font-family: var(--font-display); font-size: 20px; font-weight: 700; color: #5E6D4E; }
+.logo-text { display: flex; flex-direction: column; gap: 4px; line-height: 1.1; font-family: Inter, sans-serif; }
+.logo-text::before { content: "İREM YEMENİCİLER"; color: #1F1E1B; font-size: 15px; font-weight: 400; letter-spacing: .08em; }
+.logo-text .l1 { display: none; }
 .logo-text .l2 { font-size: 0; line-height: 0; }
-.logo-text .l2::after { content: "Odyolog"; display: block; margin-top: 3px; color: #5E6D4E; font-family: var(--font-display); font-style: italic; font-size: 15px; line-height: 1.2; }
+.logo-text .l2::after { content: "Odyolog"; display: block; margin-top: 3px; color: #5E6D4E; font-size: 13px; font-weight: 400; letter-spacing: .02em; }
 html[lang="en"] .logo-text .l2::after { content: "Audiologist"; }
-@media (max-width: 420px) { .logo-block { gap: 10px; } .logo-block img { height: 42px; } .logo-text .l1 { font-size: 17px; } }
+@media (max-width: 420px) { .logo-block { gap: 10px; } .logo-block img { height: 42px; } .logo-text::before { font-size: 13px; } .logo-text .l2::after { font-size: 10.5px; } }
