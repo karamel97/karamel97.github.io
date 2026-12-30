@@ -147,6 +147,7 @@ nav.site-nav a.badge { background: none; padding: 0; border-radius: 0; }
 /* ---------- Atölye başlığı (2x2 bloğun üstü) ---------- */
 .workshop-head { max-width: 1200px; margin: 54px auto 32px; padding: 0 40px; text-align: center; }
 .workshop-head .eyebrow { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 6px; }
+.workshop-head .ws-title { font-family: Inter, sans-serif; font-size: 26px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage-deep); font-weight: 500; margin: 0; }
 .workshop-head h2 { font-family: var(--font-display); font-size: clamp(26px, 3vw, 34px); font-weight: 700; margin: 0; }
 
 /* ---------- Teaser (Danışmanlık / Kitap ve Oyun) — tek 2x2 blok ---------- */
