@@ -116,8 +116,8 @@ nav.site-nav .lang-switch a { font-size: 13px; letter-spacing: .06em; }
 
 /* ---------- Kategoriler ---------- */
 .categories-head { max-width: 1200px; margin: 64px auto 28px; padding: 0 40px; text-align: center; }
-.categories-head .eyebrow { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 6px; }
-.categories-head h2 { font-family: var(--font-display); font-size: clamp(21px, 2.1vw, 26px); font-weight: 500; letter-spacing: -0.005em; margin: 0; }
+.categories-head .eyebrow { font-size: 23px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 10px; }
+.categories-head h2 { font-family: var(--font-display); font-size: 16px; font-weight: 500; letter-spacing: -0.005em; margin: 0; }
 
 .cat-list { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: flex; flex-direction: column; gap: 16px; }
 .cat-row {
@@ -142,7 +142,7 @@ nav.site-nav .lang-switch a { font-size: 13px; letter-spacing: .06em; }
 
 /* ---------- Atölye başlığı (2x2 bloğun üstü) ---------- */
 .workshop-head { max-width: 1200px; margin: 54px auto 32px; padding: 0 40px; text-align: center; }
-.workshop-head .eyebrow { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 12px; }
+.workshop-head .eyebrow { font-size: 23px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 10px; }
 .workshop-head .ws-title { font-family: Inter, sans-serif; font-size: 26px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage-deep); font-weight: 500; margin: 0; }
 .workshop-head h2 { font-family: var(--font-display); font-size: clamp(26px, 3vw, 34px); font-weight: 700; margin: 0; }
 
@@ -196,8 +196,8 @@ nav.site-nav .lang-switch a { font-size: 13px; letter-spacing: .06em; }
 
 /* ---------- Son Yazılar ---------- */
 .posts-head { max-width: 1200px; margin: 64px auto 0; padding: 0 40px; text-align: center; }
-.posts-head .eyebrow { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 12px; }
-.posts-head h2 { font-family: var(--font-display); font-size: clamp(21px, 2.1vw, 26px); font-weight: 500; letter-spacing: -0.005em; margin: 0; }
+.posts-head .eyebrow { font-size: 23px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage-deep); font-weight: 700; margin-bottom: 10px; }
+.posts-head h2 { font-family: var(--font-display); font-size: 16px; font-weight: 500; letter-spacing: -0.005em; margin: 0; }
 .posts-grid { max-width: 1200px; margin: 40px auto 0; padding: 0 40px; display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
 .post-card .post-thumb { aspect-ratio: 4/3; border-radius: 16px; background: var(--line); display: flex; align-items: center; justify-content: center; color: var(--ink-faint); font-size: 13px; margin-bottom: 16px; overflow: hidden; }
 .post-card .post-thumb img { width: 100%; height: 100%; object-fit: cover; }
@@ -427,7 +427,7 @@ html[lang="en"] .logo-text .l2::after { content: "Audiologist"; }
 .ws-board-wrap { max-width: 1200px; margin: 16px auto 0; padding: 0 40px; }
 .ws-board { padding: 0 0 8px; }
 .ws-board .workshop-head { margin: 14px auto 24px; padding: 0; }
-.workshop-head .ws-title { font-family: var(--font-display); font-size: clamp(21px, 2.1vw, 26px); font-weight: 500; letter-spacing: -0.005em; text-transform: none; color: var(--ink); margin: 0; }
+.workshop-head .ws-title { font-family: var(--font-display); font-size: 16px; font-weight: 500; letter-spacing: -0.005em; text-transform: none; color: var(--ink); margin: 0; }
 .ws-board .teaser-quad.tq-four { height: auto; max-width: none; padding: 0; grid-template-columns: repeat(2, 1fr); grid-template-rows: auto auto; gap: 16px; }
 .ws-board .teaser-quad.tq-four .tq-text {
   display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center;
@@ -438,7 +438,7 @@ html[lang="en"] .logo-text .l2::after { content: "Audiologist"; }
 .tq-ico { display: flex; flex: none; color: #5E6D4E; margin-bottom: 6px; }
 .tq-ico svg { width: 34px; height: 34px; stroke-width: 1.4; }
 .ws-board .teaser-quad.tq-four .tq-text .eyebrow { margin-bottom: 4px; }
-.ws-board .teaser-quad.tq-four .tq-text h3 { font-size: 22px; font-weight: 500; letter-spacing: -0.005em; margin: 0 0 6px; }
+.ws-board .teaser-quad.tq-four .tq-text h3 { font-size: 20px; font-weight: 500; letter-spacing: -0.005em; margin: 0 0 6px; }
 .ws-board .teaser-quad.tq-four .tq-text p { margin: 0 auto 8px; max-width: 60ch; font-size: 14px; line-height: 1.5; display: block; overflow: visible; }
 .ws-board .teaser-quad.tq-four .tq-text .btn-pill { align-self: center; background: none; padding: 0 0 2px; border-radius: 0; font-size: 14px; font-weight: 700; color: var(--sage-deep); border-bottom: 1.5px solid var(--sage); }
 @media (max-width: 700px) { .ws-board .teaser-quad.tq-four { grid-template-columns: 1fr; } }
