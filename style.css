@@ -431,7 +431,7 @@ html[lang="en"] .logo-text .l2::after { content: "Audiologist"; }
 .ws-board .teaser-quad.tq-four { height: auto; max-width: none; padding: 0; grid-template-columns: repeat(2, 1fr); grid-template-rows: auto auto; gap: 16px; }
 .ws-board .teaser-quad.tq-four .tq-text {
   display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center;
-  background: #F9F7F1; border: 1.5px solid var(--line); border-radius: 16px; padding: 28px 28px 22px;
+  background: var(--box); border: 1.5px solid var(--line); border-radius: 16px; padding: 28px 28px 22px;
   transition: transform .15s ease, border-color .15s ease;
 }
 .ws-board .teaser-quad.tq-four .tq-text:hover { transform: translateY(-2px); border-color: var(--sage); }
