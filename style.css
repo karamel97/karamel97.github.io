@@ -431,16 +431,15 @@ html[lang="en"] .logo-text .l2::after { content: "Audiologist"; }
 .ws-board .teaser-quad.tq-four { height: auto; max-width: none; padding: 0; grid-template-columns: repeat(2, 1fr); grid-template-rows: auto auto; gap: 16px; }
 .ws-board .teaser-quad.tq-four .tq-text {
   display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center;
-  background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; padding: 28px 28px 22px;
+  background: #F9F7F1; border: 1.5px solid var(--line); border-radius: 16px; padding: 28px 28px 22px;
   transition: transform .15s ease, border-color .15s ease;
 }
 .ws-board .teaser-quad.tq-four .tq-text:hover { transform: translateY(-2px); border-color: var(--sage); }
-.tq-num { display: none; }
 .tq-ico { display: flex; flex: none; color: #5E6D4E; margin-bottom: 6px; }
 .tq-ico svg { width: 34px; height: 34px; stroke-width: 1.4; }
 .ws-board .teaser-quad.tq-four .tq-text .eyebrow { margin-bottom: 4px; }
 .ws-board .teaser-quad.tq-four .tq-text h3 { font-size: 22px; font-weight: 500; letter-spacing: -0.005em; margin: 0 0 6px; }
-.ws-board .teaser-quad.tq-four .tq-text p { margin: 0 auto 8px; max-width: 46ch; font-size: 14px; line-height: 1.5; display: block; overflow: visible; }
+.ws-board .teaser-quad.tq-four .tq-text p { margin: 0 auto 8px; max-width: 60ch; font-size: 14px; line-height: 1.5; display: block; overflow: visible; }
 .ws-board .teaser-quad.tq-four .tq-text .btn-pill { align-self: center; background: none; padding: 0 0 2px; border-radius: 0; font-size: 14px; font-weight: 700; color: var(--sage-deep); border-bottom: 1.5px solid var(--sage); }
 @media (max-width: 700px) { .ws-board .teaser-quad.tq-four { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .ws-board-wrap { padding: 0 16px; } }
